@@ -1,3 +1,4 @@
+process.exit(1);
 // Backend mẫu (Node, không phụ thuộc thư viện ngoài): đọc PORT và DATABASE_URL từ biến môi trường
 const http = require("http");
 const net = require("net");
